@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.blacklinecreative.houseofworlds",
+   "sha256_cert_fingerprints": [
+    "35:D3:F5:B6:5B:A6:7B:15:E0:24:CE:DB:1E:B0:9E:15:B4:58:29:C0:FF:C6:8A:F7:E5:F3:73:C6:D2:E4:30:ED"
+   ]
+  }
+ }
+]
